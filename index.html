@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Security Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>MEGSYRA</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#assessment">Assessment</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>API Security Assessment</h1>
+    <p>Secure API Testing & Risk Assessment Dashboard</p>
+    <button onclick="showAssessment()">Start Assessment</button>
+</section>
+
+<section class="container">
+    <h2>Task 3 - Security Areas</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>API Security</h3>
+            <p>Review API authentication and access controls.</p>
+        </div>
+
+        <div class="card">
+            <h3>Input Validation</h3>
+            <p>Check whether user inputs are properly validated.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secrets Management</h3>
+            <p>Check secure storage of API keys and secrets.</p>
+        </div>
+
+        <div class="card">
+            <h3>Dependency Risks</h3>
+            <p>Review third-party libraries and dependencies.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container assessment" id="assessment">
+    <h2>Security Assessment Form</h2>
+
+    <label>API Name</label>
+    <input type="text" id="apiName"
+           placeholder="Enter API name">
+
+    <label>Authentication Status</label>
+    <select id="auth">
+        <option value="">Select Status</option>
+        <option value="Secure">Secure</option>
+        <option value="Needs Review">Needs Review</option>
+    </select>
+
+    <label>Input Validation</label>
+    <select id="validation">
+        <option value="">Select Status</option>
+        <option value="Passed">Passed</option>
+        <option value="Needs Review">Needs Review</option>
+    </select>
+
+    <label>Secrets Management</label>
+    <select id="secrets">
+        <option value="">Select Status</option>
+        <option value="Secure">Secure</option>
+        <option value="Needs Review">Needs Review</option>
+    </select>
+
+    <label>Dependency Security</label>
+    <select id="dependency">
+        <option value="">Select Status</option>
+        <option value="Secure">Secure</option>
+        <option value="Needs Review">Needs Review</option>
+    </select>
+
+    <button onclick="assessAPI()">Submit Assessment</button>
+
+    <div id="result"></div>
+</section>
+
+<footer>
+    <p>© 2026 MEGSYRA | Cybersecurity Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
